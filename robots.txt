@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://ahmedarafaclinic.com/sitemap.xml
+Sitemap: https://ahmedarafaclinic.com/video-sitemap.xml
