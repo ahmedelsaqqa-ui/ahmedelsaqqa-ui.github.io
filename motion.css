@@ -1,0 +1,57 @@
+/* Clinic site motion layer. Uses the site's existing colours only.
+   No page content depends on this file or on motion.js.
+   Spring curve generated with Motion 15.1.0: spring(stiffness 400, damping 30). */
+:root{
+  --m-press:120ms;      /* finger down: must feel instant */
+  --m-hover:180ms;
+  --m-move:260ms;       /* accordion, nav line */
+  --m-out:cubic-bezier(.22,1,.36,1);
+  --m-spring:linear(0,.1419,.4081,.6576,.8394,.95,1.0056,1.026,1.0276,1.0214,1.0138,1.0074,1.0031,1.0006,.9995,1,1)
+}
+
+/* Navigation: underline grows from the reading side (right in Arabic) */
+.quick-nav a{text-decoration:none;background:linear-gradient(currentColor,currentColor) right bottom/0 2px no-repeat}
+.quick-nav a[aria-current]{background-size:100% 2px}
+
+/* Booking buttons: press feedback */
+.book a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.book a:active{transform:scale(.97)}
+
+/* Homepage FAQ (built by motion.js from the existing h3 + p) */
+.m-faq{border-bottom:1px solid #d6ceb9}
+.m-faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
+.m-faq summary::-webkit-details-marker{display:none}
+.m-faq summary h3{margin:0;font-size:1.05rem;line-height:1.7}
+.m-faq summary::after{content:"";flex:none;width:.5rem;height:.5rem;margin-inline-end:.3rem;border:solid #0f6b6e;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.m-faq[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.m-faq summary:focus-visible{outline:2px solid #075d60;outline-offset:3px}
+.m-faq p{margin:0;padding-bottom:1rem}
+
+/* Reading progress on long articles */
+.m-progress{display:none}
+
+@media (hover:hover){
+  .book a:hover{background-color:#f5bd4e}
+  .quick-nav a:hover{background-size:100% 2px}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  .quick-nav a{transition:background-size var(--m-move) var(--m-out)}
+  .book a{transition:transform 500ms var(--m-spring),background-color var(--m-hover) ease-out}
+  .book a:active{transition:transform var(--m-press) ease-out}
+  .m-faq{interpolate-size:allow-keywords}
+  .m-faq summary::after{transition:transform var(--m-move) var(--m-out)}
+  .m-faq::details-content{height:0;opacity:0;overflow:clip;transition:height var(--m-move) var(--m-out),opacity 180ms ease-out,content-visibility var(--m-move) allow-discrete}
+  .m-faq[open]::details-content{height:auto;opacity:1}
+
+  @supports (animation-timeline:scroll()){
+    .m-progress{display:block;position:fixed;inset:0 0 auto;height:3px;background:#0f6b6e;transform-origin:right;pointer-events:none;z-index:10;animation:m-progress linear both;animation-timeline:scroll(root)}
+    @keyframes m-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  }
+
+  /* Short cross-fade between pages, where the browser supports it */
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){animation-duration:180ms;animation-timing-function:ease-out}
+}
+
+@media print{.m-progress{display:none}}
