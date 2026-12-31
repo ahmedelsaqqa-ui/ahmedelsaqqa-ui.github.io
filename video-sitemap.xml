@@ -275,4 +275,15 @@
       <video:publication_date>2026-11-22T03:22:01-08:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/emg-pain-duration.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wkTg3bDCPOQ/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>هل رسم العصب مؤلم؟ 251 مريض جاوبوا</video:title>
+      <video:description>هل رسم العصب مؤلم؟ 251 مريض جاوبوا — فيديو قصير للدكتور أحمد عرفة السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/wkTg3bDCPOQ</video:player_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-12-29T10:00:21-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
