@@ -286,4 +286,26 @@
       <video:publication_date>2026-12-29T10:00:21-08:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/muscle-twitching.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/A3DkG4C71do/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>العضلة بترف لوحدها: إمتى تقلق؟</video:title>
+      <video:description>العضلة بترف لوحدها: إمتى تقلق؟ — فيديو قصير للدكتور أحمد عرفة السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/A3DkG4C71do</video:player_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-12-31T10:00:35-08:00</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/knee-pain.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/r0wpgM_1I1I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>تمرين خشونة الركبة وإنتي قاعدة على الكرسي</video:title>
+      <video:description>تمرين خشونة الركبة وإنتي قاعدة على الكرسي — فيديو قصير للدكتور أحمد عرفة السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/r0wpgM_1I1I</video:player_loc>
+      <video:duration>56</video:duration>
+      <video:publication_date>2026-12-31T11:19:18-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
