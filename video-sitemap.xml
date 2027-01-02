@@ -319,4 +319,15 @@
       <video:publication_date>2026-11-01T00:32:32-07:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/rheumatology-treatment-egypt.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QBXa8IS2yU0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>علاج الروماتيزم في مصر للمرضى من خارج مصر: ورقك قبل التذكرة</video:title>
+      <video:description>علاج الروماتيزم في مصر للمرضى من خارج مصر — فيديو قصير للدكتور أحمد عرفه السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/QBXa8IS2yU0</video:player_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-31T23:50:59-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
