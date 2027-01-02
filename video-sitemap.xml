@@ -341,4 +341,15 @@
       <video:publication_date>2027-01-01T10:00:24-08:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/knee-pain.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-pWqDOioP-o/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>اختبار الكرسي: اعرف قوة رجليك في ٣٠ ثانية من غير أجهزة</video:title>
+      <video:description>اختبار الكرسي لقوة الرجل — فيديو قصير للدكتور أحمد عرفه السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/-pWqDOioP-o</video:player_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-12-02T22:18:46-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
