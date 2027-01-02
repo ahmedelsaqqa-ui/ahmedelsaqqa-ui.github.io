@@ -330,4 +330,15 @@
       <video:publication_date>2026-12-31T23:50:59-08:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://ahmedarafaclinic.com/lateral-hip-pain.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/icnEwQlkpU4/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>وجع الفخد عند النوم على الجنب: وتر ولا عرق نسا؟</video:title>
+      <video:description>وجع الفخد عند النوم على الجنب — فيديو قصير للدكتور أحمد عرفه السقا.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/icnEwQlkpU4</video:player_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2027-01-01T10:00:24-08:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
